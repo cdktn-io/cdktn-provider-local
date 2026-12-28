@@ -4,7 +4,9 @@
 
 ### DataLocalFile <a name="DataLocalFile" id="@cdktn/provider-local.dataLocalFile.DataLocalFile"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/local/2.9.1/docs/data-sources/file local_file}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/local/2.9.1/docs/data-sources/file | local_file}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-local.dataLocalFile.DataLocalFile.Initializer"></a>
 
@@ -108,7 +110,7 @@ Path to the file that will be read.
 
 The data source will return an error if the file does not exist.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/local/2.9.1/docs/data-sources/file#filename DataLocalFile#filename}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/local/2.9.1/docs/data-sources/file#filename | DataLocalFile#filename}
 
 ---
 
@@ -530,7 +532,7 @@ The construct id used in the generated config for the DataLocalFile to import.
 
 The id of the existing DataLocalFile that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/local/2.9.1/docs/data-sources/file#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/local/2.9.1/docs/data-sources/file#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -940,7 +942,7 @@ Path to the file that will be read.
 
 The data source will return an error if the file does not exist.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/local/2.9.1/docs/data-sources/file#filename DataLocalFile#filename}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/local/2.9.1/docs/data-sources/file#filename | DataLocalFile#filename}
 
 ---
 

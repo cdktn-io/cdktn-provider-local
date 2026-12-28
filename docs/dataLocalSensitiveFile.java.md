@@ -4,7 +4,9 @@
 
 ### DataLocalSensitiveFile <a name="DataLocalSensitiveFile" id="@cdktn/provider-local.dataLocalSensitiveFile.DataLocalSensitiveFile"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/local/2.9.1/docs/data-sources/sensitive_file local_sensitive_file}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/local/2.9.1/docs/data-sources/sensitive_file | local_sensitive_file}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-local.dataLocalSensitiveFile.DataLocalSensitiveFile.Initializer"></a>
 
@@ -106,7 +108,7 @@ Path to the file that will be read.
 
 The data source will return an error if the file does not exist.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/local/2.9.1/docs/data-sources/sensitive_file#filename DataLocalSensitiveFile#filename}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/local/2.9.1/docs/data-sources/sensitive_file#filename | DataLocalSensitiveFile#filename}
 
 ---
 
@@ -486,7 +488,7 @@ The construct id used in the generated config for the DataLocalSensitiveFile to 
 
 The id of the existing DataLocalSensitiveFile that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/local/2.9.1/docs/data-sources/sensitive_file#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/local/2.9.1/docs/data-sources/sensitive_file#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -896,7 +898,7 @@ Path to the file that will be read.
 
 The data source will return an error if the file does not exist.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/local/2.9.1/docs/data-sources/sensitive_file#filename DataLocalSensitiveFile#filename}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/local/2.9.1/docs/data-sources/sensitive_file#filename | DataLocalSensitiveFile#filename}
 
 ---
 
